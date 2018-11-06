@@ -1,3 +1,3 @@
 Welcome to the Sushi wiki!
 
-* [kirkgleffe/Sushi](http://sushi.gleffe.com/)
+* [Demo](http://sushi.gleffe.com/)
